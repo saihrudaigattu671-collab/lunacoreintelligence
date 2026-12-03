@@ -153,11 +153,14 @@ export default function RootLayout({
       </script> 
 
 
-        <div
-          dangerouslySetInnerHTML={{
-            __html: ` <agents-chatkit ziaAgents=  '{orgId:"60084985888", entityId:"7753000000016277"}'></agents-chatkit> `,
-          }}
-        />
+       <div
+  id="lunacore-chatkit-root"
+  dangerouslySetInnerHTML={{
+    __html: `
+      <agents-chatkit ziaAgents='{orgId:"60084985888", entityId:"7753000000016277"}'></agents-chatkit>
+    `,
+  }}
+/>
       </body>
     </html>
   )
