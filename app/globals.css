@@ -428,6 +428,7 @@ agents-chatkit iframe {
   max-height: calc(100vh - 110px) !important;
   right: 12px !important;
   bottom: 12px !important;
+ }
 }
 
 /* =====================================
