@@ -147,17 +147,19 @@ export default function RootLayout({
     gtag('js', new Date());
     gtag('config', 'G-NG1QL8PV76');
   `}
-</Script>
+  
+<Script
+  src="https://agents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js"
+  strategy="afterInteractive"
+/>
 
-      <script src= "https://agents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js" >
-      </script> 
-
-
-       <div
+<div
   id="lunacore-chatkit-root"
   dangerouslySetInnerHTML={{
     __html: `
-      <agents-chatkit ziaAgents='{orgId:"60084985888", entityId:"7753000000016277"}'></agents-chatkit>
+      <agents-chatkit
+        ziaAgents='{id:"cqGrpBupmBw_hoCOYfDNaJuisAR3qBAehLnF3iq8Zn94-kjvLoRPV2ipfFAwVGAp_tPgzBu_Gcs"}'
+      ></agents-chatkit>
     `,
   }}
 />
