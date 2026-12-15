@@ -44,11 +44,9 @@ export default function HomePage() {
       <main>
         {/* Hero Section */}
         <section
-          className="shell"
+          className="shell home-hero"
           style={{
-            padding: '5rem 1.5rem 3rem',
             textAlign: 'center',
-            maxWidth: '850px',
           }}
         >
           <div
@@ -70,9 +68,8 @@ export default function HomePage() {
           </div>
 
           <h1
+            className="home-hero-title"
             style={{
-              fontSize: '3rem',
-              lineHeight: 1.2,
               fontWeight: 800,
               letterSpacing: '-0.02em',
               marginBottom: '1.25rem',
@@ -82,10 +79,9 @@ export default function HomePage() {
           </h1>
 
           <p
+            className="home-hero-description"
             style={{
-              fontSize: '1.25rem',
               color: 'var(--text-muted)',
-              lineHeight: 1.6,
               marginBottom: '2.5rem',
             }}
           >
