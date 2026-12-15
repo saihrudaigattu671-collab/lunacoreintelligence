@@ -380,6 +380,38 @@ a {
   }
 }
 
+.home-hero {
+  max-width: 850px;
+  padding: 5rem 1.5rem 3rem;
+}
+
+.home-hero-title {
+  font-size: clamp(2rem, 7vw, 3rem);
+  line-height: 1.2;
+}
+
+.home-hero-description {
+  font-size: clamp(1rem, 3.5vw, 1.25rem);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 2rem 1rem 3rem !important;
+  }
+
+  .home-hero-title {
+    font-size: 1.875rem !important;
+    line-height: 1.25 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-hero-description {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+  }
+}
+
 @media (max-width: 768px) {
   .shell {
     padding: 0 1rem;
