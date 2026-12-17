@@ -471,7 +471,6 @@ a {
 
 #lunacore-chatkit-root agents-chatkit {
   position: fixed !important;
-  right: 24px !important;
   bottom: 24px !important;
   z-index: 2147483001 !important;
   display: block !important;
@@ -483,7 +482,6 @@ a {
 /* Mobile positioning */
 @media (max-width: 768px) {
   #lunacore-chatkit-root agents-chatkit {
-    right: 32px !important;
     bottom: max(12px, env(safe-area-inset-bottom)) !important;
     max-width: calc(100vw - 44px) !important;
     max-height: calc(100dvh - 24px) !important;
