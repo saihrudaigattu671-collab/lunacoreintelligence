@@ -483,9 +483,9 @@ a {
 /* Mobile positioning */
 @media (max-width: 768px) {
   #lunacore-chatkit-root agents-chatkit {
-    right: 12px !important;
+    right: 32px !important;
     bottom: max(12px, env(safe-area-inset-bottom)) !important;
-    max-width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 44px) !important;
     max-height: calc(100dvh - 24px) !important;
   }
 }
