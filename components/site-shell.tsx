@@ -85,7 +85,7 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <div className="shell footer-grid" style={{ gridTemplateColumns: '1.5fr 1fr 1fr 1.2fr' }}>
+      <div className="shell footer-grid">
         <div>
           <div className="logo-container" style={{ marginBottom: '1rem', gap: '0.75rem' }}>
             <img src={markUrl} alt="Lunacore Logo" className="brand-logo" style={{ height: '40px', width: 'auto' }} />
